@@ -28,6 +28,9 @@ src/
   main.ts              # Application entry point
 ```
 
+## Database
+<img width="319" height="298" alt="image" src="https://github.com/user-attachments/assets/95305ff6-a49c-4786-a845-9b5ad2558921" />
+
 ## Getting Started
 
 ### Prerequisites
